@@ -401,6 +401,7 @@ In parternship with:
 ### App Store
 *Libs to help with apple app store, in app purchases and receipt validation.* [back to top](#readme) 
 
+* [ios-appstore-preflight](https://github.com/Tomsabay/ios-appstore-preflight) - Zero-dependency 50ms static App Store review preflight auditor catching `PrivacyInfo.xcprivacy`, StoreKit restore, Account Deletion, and Guideline 2.1/3.1.1/5.1.1 traps before upload.
 * [Apphud](https://github.com/apphud/ApphudSDK) - Lightweight library to easily handle auto-renewable subscriptions with no backend required.
 * [AppReview](https://github.com/mezhevikin/AppReview) - A tiny library to request review on the AppStore via SKStoreReviewController.
 * [Flare](https://github.com/space-code/flare) - A framework that simplifies working with in-app purchases on iOS, macOS, tvOS, and watchOS, with full support for both StoreKit 1 and StoreKit 2.

@@ -351,6 +351,7 @@ In parternship with:
 * [Ease](https://github.com/roberthein/Ease) - Animate everything with Ease.
 * [EasyAnimation](https://github.com/icanzilb/EasyAnimation) - A library to take the power of UIView.animateWithDuration(_:, animations:...) to a whole new level.
 * [Elephant](https://github.com/s2mr/Elephant) - Elegant SVG animation kit.
+* [ExodeUI](https://github.com/exodeUI/exode-swift) - Swift runtime for the ExodeUI physics-driven animation engine, interactive mascots, and state-driven animated icons.
 * [FlightAnimator](https://github.com/AntonTheDev/FlightAnimator) - Natural Blocks Based Core Animation Framework.
 * [Gemini](https://github.com/shoheiyokoyama/Gemini) - Gemini is rich scroll based animation framework.
 * [IBAnimatable](https://github.com/IBAnimatable/IBAnimatable) - Design and prototype UI, interaction, navigation, transition and animation for App Store ready Apps in Interface Builder with IBAnimatable.

@@ -4801,6 +4801,15 @@
       "homepage":"https://github.com/efremidze/VisualEffectView"
     },
     {
+      "title":"Theseus",
+      "category":"blur",
+      "description":"Liquid Glass effects from iOS 27, backported to iOS 13+ and rendered in Metal.",
+      "homepage":"https://github.com/valzevul/Theseus",
+      "tags":[
+        "ios"
+      ]
+    },
+    {
       "title":"SwiftLinkPreview",
       "category":"utility",
       "description":"It makes a preview from an url, grabbing all information such as title, relevant texts and images.",

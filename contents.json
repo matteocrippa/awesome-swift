@@ -6816,7 +6816,7 @@
     {
       "title":"HaishinKit",
       "category":"streaming",
-      "description":"Camera and Microphone streaming library via RTMP, HLS for iOS, macOS, tvOS.",
+      "description":"Swift SDK for live audio and video capture, mixing, and streaming over RTMP and SRT on iOS, macOS, tvOS, and visionOS.",
       "homepage":"https://github.com/HaishinKit/HaishinKit.swift"
     },
     {

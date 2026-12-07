@@ -406,6 +406,7 @@ In parternship with:
 * [Flare](https://github.com/space-code/flare) - A framework that simplifies working with in-app purchases on iOS, macOS, tvOS, and watchOS, with full support for both StoreKit 1 and StoreKit 2.
 * [InAppPurchase](https://github.com/jinSasaki/InAppPurchase) - A Simple, Lightweight and Safe framework for In App Purchase.
 * [merchantkit](https://github.com/benjaminmayo/merchantkit) - A modern In-App Purchases management framework for iOS.
+* [RevenueDot](https://github.com/revenuedot/purchases-ios) - Open-source in-app purchase and subscription SDK + backend for iOS, macOS, tvOS, watchOS, and visionOS (compatible with the RevenueCat SDK).
 * [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) - Lightweight In App Purchases framework.
 
 ### Audio

@@ -857,6 +857,12 @@
       "homepage":"https://www.hackingwithswift.com"
     },
     {
+      "title":"prepdev",
+      "category":"third-party-guides",
+      "description":"Animated iOS lessons and real interview questions with spoken answers, follow-ups and common mistakes. Paid, with the 10 most-asked questions free.",
+      "homepage":"https://prepdev.online/questions"
+    },
+    {
       "title":"SwiftDoc",
       "category":"third-party-guides",
       "description":"Auto-generated documentation.",

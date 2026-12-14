@@ -290,6 +290,7 @@ In parternship with:
 * [MemberwiseInit](https://github.com/gohanlon/swift-memberwise-init-macro) - `@MemberwiseInit` is a Swift Macro that can more often provide your intended `init`, while following the same safe-by-default semantics of Swift’s memberwise initializers.
 * [Model2App](https://github.com/Q-Mobile/Model2App) - Turn your data model into a working CRUD app.
 * [Oh My Android](https://github.com/ateymoori/oh-my-android) - A macOS control panel for the Android Emulator with one-click toggles and a built-in MCP server for AI agents.
+* [PastePlus](https://github.com/k7airos/PastePlus) - Native Swift 6 macOS clipboard manager, screenshot annotator, OCR, screen pin, and auto-zoom screen recorder (100% local SQLite).
 * [Surmagic](https://github.com/gurhub/surmagic) - Create XCFrameworks with ease! A Command Line Tool to create XCFramework for multiple platforms at one shot! iOS, Mac Catalyst, tvOS, macOS, and watchOS.
 * [SwagGen](https://github.com/yonaskolb/SwagGen) :penguin: - A command line tool for generating a REST API from a Swagger spec based off Stencil templates.
 * [Swiftbrew](https://github.com/swiftbrew/Swiftbrew) - Homebrew for Swift packages.

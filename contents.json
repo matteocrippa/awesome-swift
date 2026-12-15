@@ -8806,6 +8806,13 @@
       "description":"Raster drawing engine with no UI and no dependencies.",
       "homepage":"https://github.com/joshlin2201/itspaint",
       "tags":["macos"]
+    },
+    {
+      "title":"Mirrorcord",
+      "category":"misc",
+      "description":"A Mac app that mirrors and controls a USB-connected iPhone, on Intel and Apple silicon Macs running macOS 13 or later.",
+      "homepage":"https://github.com/az-13/mirrorcord",
+      "tags":["macos","appkit","iphone","screen-mirroring"]
     }
   ]
 }

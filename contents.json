@@ -1290,6 +1290,13 @@
       "homepage":"https://github.com/AliSoftware/Dip"
     },
     {
+      "title":"autotouch-swift",
+      "category":"api",
+      "description":"Official Swift SDK for the Autotouch AI B2B sales engagement REST API.",
+      "homepage":"https://github.com/Autotouch-AI/autotouch-swift",
+      "tags":["sdk", "api", "rest", "sales"]
+    },
+    {
       "title":"RandomUserSwift",
       "category":"api",
       "description":"Framework to Generate Random Users - An Unofficial SDK for randomuser.me.",

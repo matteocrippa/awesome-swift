@@ -8192,6 +8192,13 @@
       "homepage":"https://github.com/coderyi/YiVideoEditor"
     },
     {
+      "title":"Liveline Swift",
+      "category":"chart",
+      "description":"Real-time SwiftUI charts with scrubbing, VoiceOver and Audio Graph support.",
+      "homepage":"https://github.com/ParthJadhav/liveline-swift",
+      "tags":["iOS","macOS","tvOS","watchOS","visionOS","swiftui"]
+    },
+    {
       "title":"SwiftUICharts",
       "category":"chart",
       "description":"A charts / plotting library for SwiftUI. Works on macOS, iOS, watchOS, and tvOS and has accessibility and Localization features built in.",

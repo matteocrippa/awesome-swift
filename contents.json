@@ -8810,7 +8810,7 @@
     {
       "title":"swift-claw",
       "category":"ai",
-      "description":"A personal AI assistant in one pure-Swift binary.",
+      "description":"A self-hosted personal AI assistant in one binary.",
       "homepage":"https://github.com/ivan-magda/swift-claw",
       "tags":["agent","llm","telegram","linux"]
     }

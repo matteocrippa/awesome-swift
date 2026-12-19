@@ -8806,6 +8806,13 @@
       "description":"Raster drawing engine with no UI and no dependencies.",
       "homepage":"https://github.com/joshlin2201/itspaint",
       "tags":["macos"]
+    },
+    {
+      "title":"swift-claw",
+      "category":"ai",
+      "description":"A personal AI assistant in one pure-Swift binary.",
+      "homepage":"https://github.com/ivan-magda/swift-claw",
+      "tags":["agent","llm","telegram","linux"]
     }
   ]
 }

@@ -6545,6 +6545,13 @@
       "tags":["animation", "catalog", "llms.txt"]
     },
     {
+      "title":"Stringers",
+      "category":"other-awesome-lists",
+      "description":"Open-source catalog and AI Agent Skill for indie iOS builders: 300+ curated UI design systems (DESIGN.md), 100 on-device 60fps SwiftUI animations with source code, 166 real iPhone onboarding/paywall flows, and a 26-rule offline App Store rejection preflight scanner.",
+      "homepage":"https://github.com/komako-workshop/stringers",
+      "tags":["swiftui", "animation", "design", "ai-skill", "app-store"]
+    },
+    {
       "title":"Crossroad",
       "category":"app-routing",
       "description":":oncoming_bus: Crossroad is an URL router focused on handling Custom URL Schemes.",

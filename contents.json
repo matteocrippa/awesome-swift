@@ -8766,6 +8766,12 @@
       "tags":["agent","mcp","llm","sdk","automation"]
     },
     {
+      "title":"SparrowCamera",
+      "category":"ai",
+      "description":"On-device object detection and instance segmentation for photos and live video with Core ML.",
+      "homepage":"https://github.com/Solenvo/sparrow/tree/main/apple"
+    },
+    {
       "title":"swift-coding-agent",
       "category":"ai",
       "description":"A terminal coding agent with subagents and context compaction.",

@@ -8801,6 +8801,13 @@
       "tags":["macos","appkit","database","sql","nosql","redis"]
     },
     {
+      "title":"Noda",
+      "category":"misc",
+      "description":"Local-first native macOS infinite whiteboard and diagramming app with sketchy and architectural styles, mind maps, tables, Mermaid support, and a CLI for AI coding agents.",
+      "homepage":"https://github.com/woodti/noda",
+      "tags":["macos","swiftui","whiteboard","diagram","mindmap"]
+    },
+    {
       "title":"PaintKit",
       "category":"images",
       "description":"Raster drawing engine with no UI and no dependencies.",

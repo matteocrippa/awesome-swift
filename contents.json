@@ -8806,6 +8806,13 @@
       "description":"Raster drawing engine with no UI and no dependencies.",
       "homepage":"https://github.com/joshlin2201/itspaint",
       "tags":["macos"]
+    },
+    {
+      "title":"Kiln",
+      "category":"repl",
+      "description":"Live Swift and SwiftUI interpreter you can embed in any iOS or macOS app, rendering Swift source at runtime with no compile step.",
+      "homepage":"https://github.com/haplollc/Kiln",
+      "tags":["swiftui","interpreter","ios","macos"]
     }
   ]
 }

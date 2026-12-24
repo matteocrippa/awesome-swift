@@ -8806,6 +8806,13 @@
       "description":"Raster drawing engine with no UI and no dependencies.",
       "homepage":"https://github.com/joshlin2201/itspaint",
       "tags":["macos"]
+    },
+    {
+      "title":"ios-eras",
+      "category":"misc",
+      "description":"Drag a ruler from 2007 to 2026 and watch the iPhone rebuild itself, with every home screen, dock, notch and button redrawn in SwiftUI.",
+      "homepage":"https://github.com/haplollc/ios-eras",
+      "tags":["swiftui","ios","history"]
     }
   ]
 }

@@ -3858,6 +3858,13 @@
       "homepage":"https://github.com/nghialv/MaterialKit"
     },
     {
+      "title":"ExpressiveUI",
+      "category":"ui",
+      "description":"Material 3 Expressive components for SwiftUI.",
+      "homepage":"https://github.com/edenkollcinaku/ExpressiveUI",
+      "tags":["swiftui","material-design"]
+    },
+    {
       "title":"MPParallaxView",
       "category":"ui",
       "description":"Apple TV Parallax effect.",

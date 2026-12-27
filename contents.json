@@ -8806,6 +8806,13 @@
       "description":"Raster drawing engine with no UI and no dependencies.",
       "homepage":"https://github.com/joshlin2201/itspaint",
       "tags":["macos"]
+    },
+    {
+      "title":"Swiftlet",
+      "category":"ai",
+      "description":"Runs Qwen Mixture-of-Experts models up to 80B on Apple Silicon in a few GB of RAM by keeping the dense core in memory and streaming the expert weights from the SSD.",
+      "homepage":"https://github.com/leonickson1/Swiftlet",
+      "tags":["llm","inference","metal","mixture-of-experts","apple-silicon","on-device-ai"]
     }
   ]
 }

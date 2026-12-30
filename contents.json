@@ -8806,6 +8806,13 @@
       "description":"Raster drawing engine with no UI and no dependencies.",
       "homepage":"https://github.com/joshlin2201/itspaint",
       "tags":["macos"]
+    },
+    {
+      "title":"Coinpaprika",
+      "category":"api",
+      "description":"Client for the Coinpaprika cryptocurrency market data API: coins, tickers, exchanges and OHLCV.",
+      "homepage":"https://github.com/coinpaprika/coinpaprika-api-swift-client",
+      "tags":["ios","macos","tvos","watchos"]
     }
   ]
 }

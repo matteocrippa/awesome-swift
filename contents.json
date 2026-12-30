@@ -8806,6 +8806,13 @@
       "description":"Raster drawing engine with no UI and no dependencies.",
       "homepage":"https://github.com/joshlin2201/itspaint",
       "tags":["macos"]
+    },
+    {
+      "title":"XWinCode",
+      "category":"editor-support",
+      "description":"Swift IDE for Windows with SourceKit-LSP, a live SwiftUI preview and iPhone builds through xtool.",
+      "homepage":"https://github.com/OnelightCyber/XWinCode",
+      "tags":["windows","ios","swiftui"]
     }
   ]
 }

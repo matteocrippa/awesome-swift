@@ -863,6 +863,13 @@
       "homepage":"https://sosumi.ai/"
     },
     {
+      "title":"Apple Docs 2.0 MCP",
+      "category":"third-party-guides",
+      "description":"Your agent reads Apple's docs before writing Swift, then checks its code for outdated APIs.",
+      "homepage":"https://github.com/mishafyi/Apple-Docs-2.0-MCP",
+      "tags":["mcp", "documentation", "wwdc"]
+    },
+    {
       "title":"SwiftGuide CN",
       "category":"third-party-guides",
       "description":"A Chinese written guide.",
